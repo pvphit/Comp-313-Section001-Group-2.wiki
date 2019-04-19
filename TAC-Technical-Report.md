@@ -1,1 +1,4 @@
-Link to the TAC Technical Report: https://drive.google.com/open?id=1_eDfAH5SMTHX2_M0Rn5QqDT6BVfFvdpm
+Final Technical Report: https://drive.google.com/open?id=1CcPqIAkpdSEq2idS8SodnWt8Eljfj8EO
+
+
+
